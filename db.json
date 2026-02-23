@@ -1,0 +1,69 @@
+{
+  "users": [
+    {
+      "id": "4113",
+      "UserName": "venky",
+      "Password": "venky123",
+      "Email": "venky@gmail.com",
+      "Mobile": "+919876543209"
+    },
+    {
+      "id": "1e86",
+      "UserName": "prasad",
+      "Password": "pra999",
+      "Email": "prasad@gmail.com",
+      "Mobile": "+916302362948"
+    },
+    {
+      "id": "4223",
+      "UserName": "Ramu",
+      "Password": "ramu@123",
+      "Email": "ramu@gmail.com",
+      "Mobile": "+919876543209"
+    }
+  ],
+  "appointments": [
+    {
+      "title": "Python Class",
+      "description": "at sr..nagar in hyderabad\n",
+      "date": "2025-12-16",
+      "username": "venky",
+      "id": "e1f8"
+    },
+    {
+      "title": "Project java",
+      "description": "prepare documention on project",
+      "date": "2026-01-09",
+      "username": "prasad",
+      "id": "e581"
+    },
+    {
+      "id": "37ac",
+      "title": "Frontend course",
+      "description": "Frontend includes HTML,CSS,JS,Bootstrap,react.js",
+      "date": "2026-01-07",
+      "username": "Ramu"
+    },
+    {
+      "id": "ecfe",
+      "title": "Backend course",
+      "description": "Backend includes java,spring boot,database",
+      "date": "2026-01-08",
+      "username": "Ramu"
+    },
+    {
+      "title": "React",
+      "description": "react workshop on 19 features at kphb",
+      "date": "2026-01-01",
+      "username": "prasad",
+      "id": "d3b8"
+    },
+    {
+      "id": "d73e",
+      "title": "JDBC",
+      "description": "jdbc on crud opeartions using sql",
+      "date": "2026-01-10",
+      "username": "prasad"
+    }
+  ]
+}
